@@ -1,3 +1,14 @@
+# 목차
+1. [상황](#-상황)
+2. [목표](#-목표)
+3. [행동](#-행동)
+4. [결과](#-결과)
+5. [관련 지식 정리](#-관련-지식-정리) <br>
+  5-1. [Spring boot 3.x에서 QueryDSL 설정 권장 방법](#-Spring-boot-3.x에서-QueryDSL-설정-권장-방법) <br>
+  5-2. [Spring Boot 2.x vs 3.x 차이점](#-Spring-boot-2.x-vs-3.x-차이점)
+
+***
+
 # 상황
 2025.06.12 기준 [spring initializr](https://start.spring.io/)에서 공식적으로 릴리스된 최신의 안정 버전(GA, General Availability)은 3.5.0였으므로 선택됨.
 <br>
