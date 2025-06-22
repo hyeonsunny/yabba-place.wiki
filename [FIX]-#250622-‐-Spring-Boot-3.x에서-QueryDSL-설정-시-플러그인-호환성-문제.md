@@ -4,8 +4,8 @@
 3. [행동](#행동)
 4. [결과](#결과)
 5. [관련 지식 정리](#관련-지식-정리) <br>
-  5-1. [Spring boot 3.x에서 QueryDSL 설정 권장 방법](#Spring-boot-3.x에서-QueryDSL-설정-권장-방법) <br>
-  5-2. [Spring Boot 2.x vs 3.x 차이점](#Spring-boot-2.x-vs-3.x-차이점)
+  5-1. [Spring boot 3.x에서 QueryDSL 설정 권장 방법](#spring-boot-3x에서-querydsl-설정-권장-방법) <br>
+  5-2. [Spring Boot 2.x vs 3.x 차이점](#spring-boot-2x-vs-3x-차이점)
 
 ***
 
